@@ -1,9 +1,9 @@
 #### my [_`hackatime`_](https://hackatime.hackclub.com) stats from this week
 
 ```text
-PHP   58m 36s   █████████████████████████  100.00%
+PHP   20m 31s   █████████████████████████  100.00%
 
-total: 0 hrs 58 mins
+total: 0 hrs 20 mins
 ```
 #### contacts
 ```text
